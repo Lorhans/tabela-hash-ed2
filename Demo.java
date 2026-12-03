@@ -1,11 +1,6 @@
 import java.util.ArrayList;
 import java.util.Scanner;
 
-/**
- * Demonstração da Tabela Hash.
- * Compile: javac *.java   |   Rode: java Demo
- * Aperte ENTER para avançar entre as cenas (ótimo para gravar o vídeo).
- */
 public class Demo {
 
     static Scanner teclado = new Scanner(System.in);
